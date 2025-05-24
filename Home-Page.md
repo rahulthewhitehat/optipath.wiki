@@ -134,3 +134,34 @@ For students, job seekers, or professionals looking to:
     *   Uses simulated evolution to generate better versions
         
 5.  *   Displayed to user with download option
+
+
+**📌 Future Roadmap**
+---------------------
+
+*   ✅ Multi-format support (DOCX, TXT)
+    
+*   ✅ Resume score & rating system
+    
+*   ✅ Personalized job-match suggestions
+    
+*   ✅ Role-based resume variants
+    
+*   ✅ Login system & resume history tracking
+    
+*   ✅ Resume templates with real-time improvement
+    
+
+**🔐 Security Practices**
+-------------------------
+
+*   Secure file upload handling
+    
+*   CORS config & API key obfuscation
+    
+*   Input validation & sanitization
+    
+*   No persistent file storage – all processing is temporary
+    
+*   Rate limiting planned for future scalability
+
