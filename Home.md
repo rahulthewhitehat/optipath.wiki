@@ -1,5 +1,8 @@
-**📄 OptiPath – Resume Optimizer**
+**🧠 OptiPath - AI-Powered Resume Optimizer**
 ==================================
+
+> _“A resume doesn’t just list your past — it shapes your future. Let AI refine your story.”_
+
 
 **🧠 Overview**
 ---------------
@@ -165,3 +168,4 @@ For students, job seekers, or professionals looking to:
     
 *   Rate limiting planned for future scalability
 
+> _“In a world where first impressions are scanned, parsed, and ranked — OptiPath ensures yours makes impact, not noise.”_
